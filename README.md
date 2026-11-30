@@ -18,6 +18,17 @@ flowchart TD
 - The demonstrator reads a DHT temperature sensor and an SW420 vibration sensor. Status indicators and the relay output follow the configured states.
 - The current reading is simulated in this version.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32 Dev Module | Classifies machine status and reports it | PlatformIO esp32dev target |
+| DHT11 | Measures temperature | Digital data interface |
+| SW420 module | Indicates vibration events | Digital vibration interface |
+| Status LEDs and buzzer | Show local state and alerts | Three status indicators and one buzzer output |
+| I2C character LCD | Shows measurements and machine status | 16 by 2, address 0x27 |
+| Relay command channel | Represents the simulated machine command | Logic output |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -37,3 +48,12 @@ flowchart TD
 ## Configuration notes
 
 - Pin source: src/main.cpp, SHA-256 prefix dc6e412a0c84. The LCD address is explicit but this revision relies on the framework default I2C GPIOs, which are omitted here.
+
+## Release notes
+
+- The simulated current and measured temperature and vibration remain visible in the bench build. Use PORTFOLIO_ENABLE_NETWORK with private lab Wi-Fi settings and an operator-owned test endpoint to exercise the upload path.
+
+## Source files
+
+- [source/firmware/platformio.ini](source/firmware/platformio.ini)
+- [source/firmware/src/main.cpp](source/firmware/src/main.cpp)
