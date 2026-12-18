@@ -2,7 +2,7 @@
 
 ESP32 monitor that flags heat or vibration events, displays machine status and publishes telemetry to a web endpoint.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Fan Factory Machine Monitoring guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/fan-factory-machine-monitoring/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Fan Factory Machine Monitoring guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/esp32-machine-monitor/).
 
 **Stage** · Firmware demonstrator
 
